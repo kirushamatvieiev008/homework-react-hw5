@@ -1,0 +1,42 @@
+[
+  {
+    "id": "dish-1",
+    "name": "Burger",
+    "image": "https://static01.nyt.com/images/2025/07/25/multimedia/kla-diner-style-burger-fkmj/kla-diner-style-burger-fkmj-videoSixteenByNineJumbo1600.jpg",
+    "recipe": "lorem ipsum dolor sit amur",
+    "minutesToCook": 20,
+    "servings": 6,
+    "calories": 210,
+    "difficulty": 0
+  },
+  {
+    "id": "dish-2",
+    "name": "Pizza",
+    "image": "https://i.evrasia.in.ua/data/558_0/products/ca3bztFbp8rzauIFq6txnn3ztHCSoGR4aDOTedAO.webp",
+    "recipe": "lorem ipsum dolor sit amur",
+    "minutesToCook": 15,
+    "servings": 8,
+    "calories": 500,
+    "difficulty": 0
+  },
+  {
+    "id": "dish-3",
+    "name": "Spaghetti",
+    "image": "https://www.allrecipes.com/thmb/DZLFEwAZT2vRyo9-XjzUoALJFyI=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/19356-spaghetti-italian-VAT-Beauty-4x3-af05b7565e014c16b1c5f86d45a18738.jpg",
+    "recipe": "lorem ipsum dolor sit amur",
+    "minutesToCook": 25,
+    "servings": 4,
+    "calories": 350,
+    "difficulty": 1
+  },
+  {
+    "id": "dish-4",
+    "name": "Sushi",
+    "image": "https://cdn.media.amplience.net/i/japancentre/recipes-1541-uramaki-inside-out-sushi-roll/Uramaki-inside-out-sushi-roll?$poi$&w=700&h=410&sm=c&fmt=auto",
+    "recipe": "lorem ipsum dolor sit amur",
+    "minutesToCook": 85,
+    "servings": 4,
+    "calories": 150,
+    "difficulty": 2
+  }
+]
